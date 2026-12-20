@@ -6,3 +6,16 @@
 .site-footer{background:#0b1c2e;color:#dce3eb;padding:42px 0}.footer-inner{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px}.footer-brand{color:#fff}.footer-brand small{color:#b9c4d0}.footer-links{display:flex;gap:22px;flex-wrap:wrap;justify-content:center;font-size:13px}.footer-links a:hover{color:var(--gold)}.footer-inner>small{color:#9eacbb;font-size:12px}
 @media(max-width:800px){.menu-toggle{display:block}.main-nav{display:none;position:absolute;top:81px;left:0;right:0;background:#fff;padding:20px 5%;box-shadow:0 12px 18px rgba(0,0,0,.08);flex-direction:column;align-items:stretch;gap:16px}.main-nav.open{display:flex}.main-nav .nav-cta{text-align:center}.two-col,.contact-layout{grid-template-columns:1fr;gap:25px}.cards,.service-cards{grid-template-columns:1fr 1fr}.cta-inner{align-items:flex-start;flex-direction:column}.hero{padding:82px 0 90px}}
 @media(max-width:520px){.brand{font-size:12px}.brand small{font-size:8px}.brand-mark{width:38px;height:38px}.cards,.service-cards,.values-grid{grid-template-columns:1fr}.section{padding:60px 0}.hero-copy{font-size:16px}.page-hero{padding:55px 0}.cta-inner h2{font-size:27px}}
+.brand-logo {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+@media (max-width: 520px) {
+    .brand-logo {
+        width: 48px;
+        height: 48px;
+    }
+}
