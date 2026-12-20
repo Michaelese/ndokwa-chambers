@@ -169,3 +169,24 @@ main > .section:last-child .eyebrow {
     color: #586779;
     line-height: 1.8;
 }
+
+/* SERVICES PAGE READABILITY */
+
+.service-cards .card p {
+    color: #586779 !important;
+    opacity: 1;
+}
+
+/* BETTER MOBILE CARD LAYOUT */
+
+@media (max-width: 760px) {
+    .service-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .service-cards {
+        grid-template-columns: 1fr;
+    }
+}
