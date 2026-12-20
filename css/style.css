@@ -190,3 +190,26 @@ main > .section:last-child .eyebrow {
         grid-template-columns: 1fr;
     }
 }
+
+/* MEMBERSHIP PAGE IMPROVEMENTS */
+
+.two-col > .card {
+    background: #ffffff;
+    border: 1px solid #e1e7ed;
+    border-top: 4px solid #c69a42;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(15, 35, 55, 0.09);
+}
+
+.two-col > .card h3 {
+    color: #102b45;
+}
+
+.two-col > .card .check-list li {
+    color: #586779;
+    line-height: 1.8;
+}
+
+.two-col > .card .notice {
+    color: #586779;
+}
