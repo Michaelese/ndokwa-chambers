@@ -23,3 +23,5 @@ if (contactForm) {
     contactForm.reset();
   });
 }
+
+document.getElementById("year").textContent = new Date().getFullYear();
