@@ -134,3 +134,12 @@ main > .section:last-child .eyebrow {
         padding-bottom: 50px;
     }
 }
+
+/* ABOUT CARD ICONS */
+
+.card-icon {
+    display: inline-block;
+    margin-right: 8px;
+    font-size: 23px;
+    vertical-align: middle;
+}
